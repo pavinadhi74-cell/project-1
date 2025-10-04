@@ -1,0 +1,55 @@
+header{
+    background-color:cadetblue;
+    color: white;
+    padding: 16px 0;
+}
+.headercontent{
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+header h1{
+    margin-left:20px ;
+}
+#main{
+    background-image: url('https://i.imgur.com/oXrLmSl.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+
+}
+.main-content{
+    background-color: darkcyan;
+    padding: 20px;
+}
+body{
+    margin: 0;
+    padding: 0;
+}
+.main-button{
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: red;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+.main-button:hover{
+    background-color:brown;
+}
+footer{
+    background-color: cadetblue;
+    color: white;
+    text-align: center;
+    padding: 10;
+}
